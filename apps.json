@@ -1,0 +1,348 @@
+{
+ "apps": [
+  {
+   "appId": "yt",
+   "name": "YouTube",
+   "url": "https://www.youtube.com/tv",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=youtube.com",
+   "glow": [
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "appId": "lampa",
+   "name": "Lampa",
+   "url": "https://lampa.mx/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=lampa.mx",
+   "glow": [
+    255,
+    150,
+    50
+   ]
+  },
+  {
+   "appId": "stremio",
+   "name": "Stremio",
+   "url": "https://noobygains.github.io/stremio-vidaa-tv/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=stremio.com",
+   "glow": [
+    130,
+    90,
+    255
+   ]
+  },
+  {
+   "appId": "piped",
+   "name": "Piped",
+   "url": "https://piped.video/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=piped.video",
+   "glow": [
+    240,
+    80,
+    80
+   ]
+  },
+  {
+   "appId": "plex",
+   "name": "Plex",
+   "url": "https://app.plex.tv/tv-vidaa",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=plex.tv",
+   "glow": [
+    229,
+    160,
+    13
+   ]
+  },
+  {
+   "appId": "rakuten",
+   "name": "Rakuten TV",
+   "url": "https://prod-hisense-ui40-app.rakuten.tv/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=rakuten.tv",
+   "glow": [
+    191,
+    0,
+    0
+   ]
+  },
+  {
+   "appId": "tvpvod",
+   "name": "TVP VOD",
+   "url": "https://apps.vod.tvp.pl/apps/smarttv/hisense/index.html",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=tvp.pl",
+   "glow": [
+    0,
+    110,
+    235
+   ]
+  },
+  {
+   "appId": "sweet",
+   "name": "SWEET.TV",
+   "url": "https://vidaa.sweet.tv/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=sweet.tv",
+   "glow": [
+    255,
+    59,
+    48
+   ]
+  },
+  {
+   "appId": "gonet",
+   "name": "goNET.TV",
+   "url": "https://www.gonet.tv/onlinetv/?zarizeni=hisensetv",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=gonet.tv",
+   "glow": [
+    0,
+    150,
+    210
+   ]
+  },
+  {
+   "appId": "megogo",
+   "name": "MEGOGO",
+   "url": "https://hisense-app.megogo.net",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=megogo.net",
+   "glow": [
+    0,
+    180,
+    255
+   ]
+  },
+  {
+   "appId": "cda",
+   "name": "CDA.PL",
+   "url": "https://smarttv.cda.pl/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=cda.pl",
+   "glow": [
+    255,
+    90,
+    0
+   ]
+  },
+  {
+   "appId": "kyivstar",
+   "name": "Київстар ТБ",
+   "url": "https://prod.hisense.hisense.vidmind.cc/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=kyivstar.ua",
+   "glow": [
+    0,
+    160,
+    80
+   ]
+  },
+  {
+   "appId": "eon",
+   "name": "EON TV",
+   "url": "https://vewd.global.united.cloud/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=united.cloud",
+   "glow": [
+    120,
+    60,
+    200
+   ]
+  },
+  {
+   "appId": "triller",
+   "name": "Triller TV",
+   "url": "https://ott-apps.fite.tv/hisense/index.html",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=fite.tv",
+   "glow": [
+    230,
+    60,
+    60
+   ]
+  },
+  {
+   "appId": "uefa",
+   "name": "UEFA.tv",
+   "url": "https://tv.onvesper.com/vidaa/dce.uefatv/index.html",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=uefa.com",
+   "glow": [
+    0,
+    110,
+    220
+   ]
+  },
+  {
+   "appId": "nba",
+   "name": "NBA",
+   "url": "https://cweb-ott.nba.com/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=nba.com",
+   "glow": [
+    200,
+    30,
+    60
+   ]
+  },
+  {
+   "appId": "dazn",
+   "name": "DAZN",
+   "url": "https://tv.dazn.com/app/vidaa/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=dazn.com",
+   "glow": [
+    0,
+    230,
+    150
+   ]
+  },
+  {
+   "appId": "deezer",
+   "name": "Deezer",
+   "url": "https://tv2.deezer.com/hisense",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=deezer.com",
+   "glow": [
+    160,
+    90,
+    255
+   ]
+  },
+  {
+   "appId": "mubi",
+   "name": "MUBI",
+   "url": "https://tv-production.mubi.com/vidaa/4.0.0/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=mubi.com",
+   "glow": [
+    70,
+    70,
+    80
+   ]
+  },
+  {
+   "appId": "toon",
+   "name": "ToonGoggles",
+   "url": "https://html5.toongoggles.com/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=toongoggles.com",
+   "glow": [
+    255,
+    180,
+    0
+   ]
+  },
+  {
+   "appId": "iwant",
+   "name": "iWant",
+   "url": "https://www.iwanttfc.com/tv2",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=iwanttfc.com",
+   "glow": [
+    240,
+    90,
+    120
+   ]
+  },
+  {
+   "appId": "tet",
+   "name": "Tet+",
+   "url": "https://vidaa.tet.plus/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=tet.plus",
+   "glow": [
+    230,
+    40,
+    90
+   ]
+  },
+  {
+   "appId": "canal",
+   "name": "CANAL+",
+   "url": "https://fork.prod.middle-bo.canal.canalplustech.pro/service/vidaa",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=canalplus.com",
+   "glow": [
+    30,
+    30,
+    40
+   ]
+  },
+  {
+   "appId": "polsat",
+   "name": "Polsat Box Go",
+   "url": "https://tv.polsatboxgo.pl/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=polsatboxgo.pl",
+   "glow": [
+    200,
+    0,
+    50
+   ]
+  },
+  {
+   "appId": "disney",
+   "name": "Disney+",
+   "url": "https://cd-dmgz.bamgrid.com/bbd/hisense_tv/index.html",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=disneyplus.com",
+   "glow": [
+    20,
+    60,
+    160
+   ]
+  },
+  {
+   "appId": "kids",
+   "name": "VIDAA Kids",
+   "url": "https://tvmodules-vidaa.vidaahub.com/VIDAAKids/V1.0/index-kids.html?webappLogo=true",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=vidaahub.com",
+   "glow": [
+    255,
+    120,
+    0
+   ]
+  },
+  {
+   "appId": "redbull",
+   "name": "Red Bull TV",
+   "url": "https://vidaa.redbull.tv/",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=redbull.tv",
+   "glow": [
+    0,
+    60,
+    160
+   ]
+  },
+  {
+   "appId": "games",
+   "name": "Game Center",
+   "url": "http://apps.tvgam.es/tv_games/hisense_portal/production/portal/index.html",
+   "icon": "https://www.google.com/s2/favicons?sz=128&domain=tvgam.es",
+   "glow": [
+    90,
+    90,
+    100
+   ]
+  }
+ ],
+ "dock": [
+  "yt",
+  "lampa",
+  "stremio",
+  "piped"
+ ],
+ "helper_dock": [],
+ "sources": [
+  {
+   "id": "TV",
+   "name": "TV"
+  },
+  {
+   "id": "HDMI1",
+   "name": "HDMI1"
+  },
+  {
+   "id": "HDMI2",
+   "name": "HDMI2"
+  },
+  {
+   "id": "HDMI3",
+   "name": "HDMI3"
+  },
+  {
+   "id": "HDMI4",
+   "name": "HDMI4"
+  },
+  {
+   "id": "AVS",
+   "name": "AV"
+  }
+ ],
+ "browser": {},
+ "greeting_name": "",
+ "clock_24h": true
+}
